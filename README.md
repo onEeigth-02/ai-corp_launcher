@@ -1,103 +1,175 @@
-# AI-CORP Launcher
+<div align="center">
 
-> One launcher. Multiple events. Endless possibilities.
+# AI-CORP LAUNCHER
 
-## 🇺🇸 English
+**Creating experiences beyond the game.**
 
-### About
+![Version](https://img.shields.io/badge/Version-1.0.8-f5b4d2?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge)
+![Minecraft](https://img.shields.io/badge/Minecraft-Java_Edition-62B47A?style=for-the-badge)
 
-AI-CORP Launcher is an independent Minecraft Java Edition launcher designed to simplify participation in community multiplayer events.
+A custom launcher for Minecraft Java Edition events.
 
-Our goal is to provide a comfortable, accessible and customizable experience, allowing players to join events without manually installing mods or configuring game files.
+[English](#english) • [Español](#español)
 
-### Features
+</div>
 
-- Microsoft authentication through OAuth 2.0.
+---
+
+# English
+
+## About us
+
+AI-CORP is an independent development team focused on creating unique multiplayer experiences, custom events and interactive environments within Minecraft Java Edition.
+
+Our goal is to simplify access to organized events while providing a consistent, customizable and accessible experience for players.
+
+## About the Launcher
+
+AI-CORP Launcher is a desktop application developed to manage Minecraft Java Edition events for communities ranging from 10 to 200 participants.
+
+The launcher simplifies the installation, configuration and maintenance of event-specific environments.
+
+The project consists of two applications:
+
+- **AI-CORP Launcher** — The application used by players to access events.
+- **AI-CORP Studio** — A management and visual customization tool for event developers.
+
+## Features
+
+- Microsoft account authentication integration.
 - Automatic Minecraft and Java installation.
 - Vanilla, Fabric, Forge and NeoForge support.
-- Automatic modpack installation and updates.
-- Resource packs, shaders and configuration management.
-- SHA-256 file integrity verification.
-- Digitally signed event manifests.
-- Customizable user interfaces.
+- Automated modpack distribution.
+- Incremental downloads and file integrity verification.
+- Independent game directories.
+- Customizable memory allocation.
+- Event pre-installation.
+- Real-time server status monitoring.
 - Remote event management.
-- Event pre-installation and availability control.
-- Automatic installation repair.
+- Interactive interfaces and animations.
+- Automatic launcher updates.
 
-### Authentication and Security
+## Screenshots
 
-AI-CORP Launcher uses Microsoft's official authentication flow. Players authenticate directly through Microsoft services without sharing their passwords with the launcher.
+<img width="1453" height="804" alt="image" src="https://github.com/user-attachments/assets/7e8d7294-643f-4a1e-96de-901c29d5a28f" />
 
-A valid Minecraft Java Edition license is required to play.
+<img width="1459" height="894" alt="image" src="https://github.com/user-attachments/assets/73a17ddb-d0b7-40b6-a6fd-a605c1c8e34c" />
 
-Minecraft Services API access is pending approval.
+## Authentication & Security
 
-### Distribution
+AI-CORP Launcher is designed to use official Microsoft authentication services and Minecraft Java Edition APIs.
 
-Minecraft game files are downloaded directly from official sources. GitHub Releases are used to distribute event content and launcher updates.
+- Authentication takes place through Microsoft's official services.
+- The launcher does not request Microsoft account passwords directly.
+- A valid Minecraft Java Edition entitlement is required to play.
+- Authentication credentials are protected using local system security mechanisms.
+- Minecraft game files are obtained from official distribution sources.
+- Event manifests are digitally signed and verified.
 
-### Development
+Access to Minecraft services is subject to authorization by Mojang.
 
-AI-CORP Launcher has been developed with the assistance of artificial intelligence throughout parts of its programming, design and optimization process.
+## Technology
 
-### Project Status
+- TypeScript
+- Electron
+- React
+- Node.js
+- XMCL
+- Skinview3D
+- GitHub Releases
 
-🚧 Currently under development and testing.
+## Development
 
-### Disclaimer
-
-AI-CORP Launcher is an independent project and is not affiliated with, endorsed by or associated with Mojang Studios or Microsoft.
+This project is developed by AI-CORP with the assistance of artificial intelligence tools during selected stages of development, debugging and documentation.
 
 ---
 
-## 🇪🇸 Español
+# Español
 
-### Acerca del proyecto
+## Sobre nosotros
 
-AI-CORP Launcher es un launcher independiente de Minecraft Java Edition diseñado para facilitar la participación en eventos multijugador de la comunidad.
+AI-CORP es un equipo de desarrollo independiente enfocado en crear experiencias multijugador originales, eventos personalizados y entornos interactivos dentro de Minecraft Java Edition.
 
-Nuestro objetivo es ofrecer una experiencia cómoda, accesible y personalizable, permitiendo que los jugadores participen en eventos sin instalar mods ni configurar archivos manualmente.
+Nuestro objetivo es facilitar el acceso a eventos organizados y ofrecer una experiencia personalizada, accesible y cómoda para los jugadores.
 
-### Características
+## Sobre el Launcher
 
-- Autenticación de Microsoft mediante OAuth 2.0.
+AI-CORP Launcher es una aplicación de escritorio desarrollada para gestionar eventos de Minecraft Java Edition pensados para comunidades de entre 10 y 200 participantes.
+
+El launcher simplifica la instalación, configuración y mantenimiento de los entornos necesarios para cada evento.
+
+El proyecto está compuesto por dos aplicaciones:
+
+- **AI-CORP Launcher** — Aplicación destinada a los jugadores.
+- **AI-CORP Studio** — Herramienta de administración y personalización visual destinada a los desarrolladores de eventos.
+
+## Características
+
+- Integración de autenticación con Microsoft.
 - Instalación automática de Minecraft y Java.
 - Compatibilidad con Vanilla, Fabric, Forge y NeoForge.
-- Instalación y actualización automática de modpacks.
-- Gestión de paquetes de recursos, shaders y configuraciones.
-- Verificación de integridad mediante SHA-256.
-- Manifiestos de eventos firmados digitalmente.
-- Interfaces de usuario personalizables.
+- Distribución automática de modpacks.
+- Descargas incrementales y verificación de integridad.
+- Directorios de juego independientes.
+- Configuración personalizada de memoria RAM.
+- Preinstalación de eventos.
+- Monitorización del estado del servidor.
 - Administración remota de eventos.
-- Preinstalación y control de disponibilidad de eventos.
-- Reparación automática de instalaciones.
+- Interfaces interactivas y animaciones.
+- Actualizaciones automáticas del launcher.
 
-### Autenticación y seguridad
+## Autenticación y seguridad
 
-AI-CORP Launcher utiliza el sistema oficial de autenticación de Microsoft. Los jugadores inician sesión directamente mediante los servicios de Microsoft sin compartir sus contraseñas con el launcher.
+AI-CORP Launcher está diseñado para utilizar los servicios oficiales de autenticación de Microsoft y las API de Minecraft Java Edition.
 
-Se requiere una licencia válida de Minecraft Java Edition para jugar.
+- La autenticación se realiza mediante los servicios oficiales de Microsoft.
+- El launcher no solicita directamente las contraseñas de Microsoft.
+- Se requiere una licencia válida de Minecraft Java Edition para jugar.
+- Las credenciales se protegen mediante mecanismos de seguridad del sistema operativo.
+- Los archivos del juego se obtienen desde fuentes oficiales.
+- Los manifiestos de los eventos cuentan con firma digital y verificación de integridad.
 
-El acceso a la API de Minecraft Services está pendiente de aprobación.
+El acceso a los servicios de Minecraft está sujeto a la autorización de Mojang.
 
-### Distribución
+## Desarrollo
 
-Los archivos originales de Minecraft se descargan directamente desde fuentes oficiales. GitHub Releases se utiliza para distribuir el contenido de los eventos y las actualizaciones del launcher.
-
-### Desarrollo
-
-AI-CORP Launcher ha sido desarrollado con asistencia de inteligencia artificial durante parte del proceso de programación, diseño y optimización.
-
-### Estado del proyecto
-
-🚧 Actualmente en desarrollo y fase de pruebas.
-
-### Aviso legal
-
-AI-CORP Launcher es un proyecto independiente que no está afiliado, patrocinado ni asociado con Mojang Studios o Microsoft.
+Este proyecto es desarrollado por AI-CORP con asistencia de herramientas de inteligencia artificial durante determinadas etapas de programación, depuración y documentación.
 
 ---
 
-**AI-CORP — 2026**
+## Development Team · Equipo de desarrollo
 
-Minecraft is a trademark of Microsoft Corporation.
+<div align="center">
+
+| Member · Integrante | Role · Función |
+|:---:|:---:|
+| **one_eigth** | Programmer · Programador |
+| **aicrodPE** | Programmer & Visual Designer · Programador y diseñador visual |
+
+</div>
+
+---
+
+## Legal Disclaimer · Aviso legal
+
+**NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
+
+Minecraft is a trademark of Mojang AB. All respective trademarks and assets belong to their original owners.
+
+**ESTE NO ES UN PRODUCTO OFICIAL DE MINECRAFT. NO ESTÁ APROBADO POR MOJANG NI MICROSOFT, NI ESTÁ ASOCIADO CON ELLOS.**
+
+- [Minecraft EULA](https://www.minecraft.net/eula)
+- [Minecraft Usage Guidelines](https://www.minecraft.net/usage-guidelines)
+
+---
+
+<div align="center">
+
+**AI-CORP**
+
+Independent Development Team
+
+© 2026 AI-CORP
+
+</div>
